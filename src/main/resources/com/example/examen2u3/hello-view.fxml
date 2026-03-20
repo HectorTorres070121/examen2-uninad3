@@ -20,6 +20,9 @@
             <Circle fx:id="circulo" fill="DODGERBLUE" layoutX="55.0" layoutY="251.0" radius="40.0" stroke="BLACK" strokeType="INSIDE" visible="false" />
             <Rectangle fx:id="resctangulo" arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="54.0" layoutX="127.0" layoutY="224.0" stroke="BLACK" strokeType="INSIDE" visible="false" width="41.0" />
             <Rectangle fx:id="cuadrado" arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="54.0" layoutX="217.0" layoutY="224.0" stroke="BLACK" strokeType="INSIDE" visible="false" width="66.0" />
+            <TextField fx:id="txt1" layoutX="390.0" layoutY="25.0" onAction="#onArea" />
+            <TextField fx:id="txt2" layoutX="390.0" layoutY="67.0" onAction="#onArea" />
+            <Label fx:id="respuesta" layoutX="457.0" layoutY="117.0" />
          </children>
       </Pane>
    </children>
