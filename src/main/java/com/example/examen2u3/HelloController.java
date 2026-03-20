@@ -50,11 +50,10 @@ public class HelloController {
     public void onArea(){
     double rec1 = Double.parseDouble(txt1.getText());
     double rec2 = Double.parseDouble(txt2.getText());
-    double res =  rec1*rec2;
-    double res2 = (rec1*rec1)*3.1416;
-    double res3 = rec1*rec1;
-    respuesta.setText("respuesta"+res);
-    respuesta.setText("respuesta "+res2);
-    respuesta.setText("respuesta "+res3);
+    if (rec1>0&&rec2>0) {
+        double res = rec1 * rec2;
+    res = (rec1*rec1)*3.1416;
+    res = rec1*rec1;
+    respuesta.setText("respuesta"+res);}
     }
 }
